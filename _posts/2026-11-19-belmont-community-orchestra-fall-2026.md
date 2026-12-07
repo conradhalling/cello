@@ -78,3 +78,9 @@ nights followed by a concert in mid-May.  To get from my house to Powers Music
 School for each rehearsal requires riding a bus, the subway, and a bus. I expect
 that I will take a Lyft to and from each rehearsal since taking a cello on the
 public transportation is not very convenient.
+
+_Added December 2, 2026_:
+
+I registered to join the
+[Belmont Community Orchestra](https://powersmusic.org/program/belmont-community-orchestra/)
+for the spring session of 2027.
