@@ -32,7 +32,7 @@
     Set the base hue and saturation for creating style colors. The variables
     are used in assets/css/light_colors.scss and assets/css/dark_colors.scss.
   */
-  --base-hue: 210; // 0 to 360
+  --base-hue: 180; // 0 to 360
   --base-saturation: 40; // 0 to 100
 
   /*
@@ -76,13 +76,15 @@
     on one line.
   - Adjust the font size and style for the subtitle.
 */
-#sidebar #avatar {
-  box-shadow: none;
-  width: 11rem; /* 176 px */
-  height: 7rem; /* 112 px */
-  border-radius: 0 !important;
-}
 
+/* #sidebar #avatar { */
+/*   box-shadow: none; */
+/*   width: 11rem; */ /* 176 px */
+/*   height: 7rem; */ /* 112 px */
+/*   border-radius: 0 !important; */
+/* } */
+
+/*
 #sidebar #avatar img {
   width: 11rem;
   height: 7rem;
@@ -97,6 +99,7 @@
   font-size: 0.9rem;
   font-style: italic !important;
 }
+*/
 
 /*
   Set the content font family.
