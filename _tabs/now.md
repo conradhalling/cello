@@ -4,7 +4,7 @@ icon: fas fa-calendar
 order: 2
 ---
 
-## Saturday, November 28, 2026
+## Thursday, December 10, 2026
 
 I continue taking cello lessons with
 [Ana Ospina](https://www.newschoolofmusic.org/faculty/ospina)
@@ -12,10 +12,15 @@ at
 [New School of Music](https://www.newschoolofmusic.org/)
 in Cambridge, Massachusetts. My progress is steady but slow.
 
-On December 1, I will apply to join the
+I have applied to join the
 [Belmont Community Orchestra](https://powersmusic.org/program/belmont-community-orchestra/)
 at [Powers Music School](https://powersmusic.org/)
-in Belmont, Massachusetts.
+in Belmont, Massachusetts. Sessions begin in March, 2027.
+
+Today I'm going to Oregon for a week, and I'm going to rent a practice cello
+and bow from the
+[David Kerr Violin Shop](https://www.kerrviolins.com/)
+in Portland.
 
 I have several posts for this journal that are unfinished:
 
@@ -23,7 +28,7 @@ I have several posts for this journal that are unfinished:
 -   A visit to Carriage House Violins in Newton Falls, Massachusetts
 -   My WMutes mutes
 -   My D. Otoni bow
--   My recently purchased Pfretzschner bow
+-   My Pfretzschner bow
 
 I have finished reading several books about the cello, including these books
 which I have not reviewed yet in this journal:
